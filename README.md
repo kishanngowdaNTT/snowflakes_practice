@@ -1,1 +1,0 @@
-# snowflakes_practice
